@@ -1,7 +1,7 @@
 # Rekba — update feed
 
 This repository holds nothing but the update manifests for
-[Rekba](https://ibraverse.ca/projects/rekba/), a bus, tram and metro app for
+[Rekba](https://rekba-landing.web.app/), a bus, tram and metro app for
 Algeria. The installed app fetches these files to find out whether a newer
 version exists.
 
@@ -14,5 +14,4 @@ Both are [Sparkle](https://sparkle-project.org/) appcast feeds: an RSS channel
 whose `<enclosure>` carries the version and the store link.
 
 The repository is public because the app has to reach it without credentials.
-The app itself is not open source — the project write-up is at
-[ibraverse.ca/projects/rekba](https://ibraverse.ca/projects/rekba/).
+The app itself is not open source; see [rekba-landing.web.app](https://rekba-landing.web.app/).
